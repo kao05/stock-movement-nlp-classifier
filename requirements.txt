@@ -1,0 +1,33 @@
+# --- Datos ---
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14.0          # guardar el dataset etiquetado en parquet
+tzdata                 # zona horaria America/New_York (necesario en Windows)
+python-dateutil
+
+# --- Texto ---
+nltk>=3.8              # TweetTokenizer para la LSTM y la EDA
+emoji>=2.0             # requerido por el tokenizador de BERTweet
+datasketch>=1.6        # deduplicación aproximada (MinHash)
+
+# --- Modelos ---
+torch>=2.1             # ver nota de instalación
+transformers>=4.40     # vinai/bertweet-base
+accelerate>=0.30       # opcional, ayuda con memoria/acumulación de gradientes
+sentencepiece          # dependencia habitual de tokenizadores en transformers
+
+# --- Evaluación y estadística ---
+scikit-learn>=1.3      # Macro-F1, MCC, ROC-AUC, matrices de confusión
+scipy>=1.11
+statsmodels>=0.14      # prueba de McNemar
+
+# --- Visualización ---
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- Utilidades y notebooks ---
+tqdm
+pyyaml                 # configs/experiment.yaml
+jupyterlab
+ipykernel
+ipywidgets
