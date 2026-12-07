@@ -1,0 +1,6 @@
+﻿Concepto,Valor
+Grupos train / val / test,8566 / 1028 / 1556
+Grupos excluidos (fuera de rango),27
+Vocabulario LSTM (min_freq),13944 (2)
+Tweets > 64 tokens (LSTM),0.008%
+Tweets ≥ 128 subpalabras (BERTweet),0.000%
