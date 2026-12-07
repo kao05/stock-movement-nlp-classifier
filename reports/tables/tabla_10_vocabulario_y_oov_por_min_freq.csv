@@ -1,0 +1,5 @@
+﻿min_freq,vocab train K=5,% tokens train → <UNK>,OOV tokens val (%),OOV tipos val (%),vocab train candidatos,"OOV tokens val, vocab candidatos (%)"
+1,23083,0.0,5.54,25.25,27128,4.95
+2,11406,4.2,7.54,33.55,13733,6.71
+3,8097,6.58,9.08,39.32,9704,7.98
+5,5536,9.71,11.48,47.79,6732,9.99

@@ -1,0 +1,16 @@
+﻿Métrica,Valor
+Grupos acción–fecha,"11,177"
+Tickers,87
+Usuarios distintos (tweets K=5),"9,357"
+Tweets candidatos totales (≤20 por grupo),"37,873"
+Tweets seleccionados K=5 (oficial),"27,049"
+Tweets seleccionados K=8 (solo comparación),"31,241"
+Tweets por grupo (K=5),2.42
+Tokens totales (K=5),"557,500"
+"Tokens por tweet (media, K=5)",20.6
+Palabras léxicas (K=5),"370,044"
+% de palabras léxicas numéricas,3.61%
+Vocabulario (palabras léxicas únicas),"26,904"
+Hapax legomena (n),"13,461"
+Hapax legomena (% del vocabulario),50.0%
+Type-token ratio (vocabulario / palabras),0.0727

@@ -1,0 +1,5 @@
+﻿variable,clase,n grupos,media,mediana,Q1,Q3,RIC
+palabras,Baja (0),5406,33.0,26.0,14.0,49.0,35.0
+palabras,Alza (1),5771,33.2,25.0,14.0,50.0,36.0
+caracteres,Baja (0),5406,219.8,170.0,97.0,327.0,230.0
+caracteres,Alza (1),5771,220.6,169.0,95.0,334.0,239.0
