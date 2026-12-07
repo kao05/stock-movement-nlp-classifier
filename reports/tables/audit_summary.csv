@@ -1,0 +1,12 @@
+,valor
+tickers_precio_y_tweets,87.0
+tweets_totales,106338.0
+tweets_validos,106338.0
+pct_sin_texto,0.0
+pct_sin_timestamp,0.0
+tweets_en_fechas_sin_cierre,20269.0
+grupos_con_tweet,25439.0
+grupos_calculables,19126.0
+grupos_neutrales,7393.0
+grupos_etiquetados,11733.0
+pct_alza,51.62
