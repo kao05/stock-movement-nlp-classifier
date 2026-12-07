@@ -1,0 +1,10 @@
+paso,n
+tweets en preprocessed,106338
+con texto,106338
+con timestamp y usuario válidos,106338
+idioma en ['en'],92506
+sin registros duplicados exactos,92446
+con cierre válido y siguiente cierre,76062
+tras 1 tweet por usuario,72566
+tras texto único por grupo,62888
+candidatos (≤20 por grupo),58714
